@@ -4,7 +4,7 @@
 # Menyiapkan Data ROW
 > Data yang akan di Visualisasikan adalah data Jumlah Sekolah Luar Biasa (SLB) yang berada di Provinsi Jawa Tengah. Data yang didapat memuat data dari SLB setiap Kabupaten di Jawa Tengah setiap Tahunnya. Data dapat di akses dari web Dapodikdesmen melalui (https://dapo.dikdasmen.kemdikbud.go.id/ )
 
-![image](https://user-images.githubusercontent.com/43957606/88157731-56370200-cc35-11ea-91c6-cf402a2f8e35.png)
+![image](https://user-images.githubusercontent.com/43957606/88160107-68ff0600-cc38-11ea-8ae6-b76c350f02f1.png)
 
 # Menyiapkan Data JSON
 > Dari data ROW yang sudah didapat, lalu measukkan data tersebut kedalam file data.json pada project Peta Indonesia di MapLinker. Provinsi Jawa tengah memiliki _“ID” : 6_  dengan _“kode”: 3329_
@@ -19,10 +19,10 @@
 
 ![image](https://user-images.githubusercontent.com/43957606/88158095-ce052c80-cc35-11ea-968a-73ee154fe849.png)
 
-![image](https://user-images.githubusercontent.com/43957606/88158171-e5441a00-cc35-11ea-9443-bd01068e6102.png)
+![image](https://user-images.githubusercontent.com/43957606/88160017-4bca3780-cc38-11ea-9173-afcee52254ad.png)
 
 Data keseluruhan dapat di akses melalui https://whoisarvian.github.io/maplinker.github.io/
 
-![image](https://user-images.githubusercontent.com/43957606/88159642-c47cc400-cc37-11ea-934e-7ce367c7ba9b.png)
+![image](https://user-images.githubusercontent.com/43957606/88159969-3b19c180-cc38-11ea-8dc3-cb6b45dbde41.png)
 
 
