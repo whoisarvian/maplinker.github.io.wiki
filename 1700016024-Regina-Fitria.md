@@ -21,7 +21,7 @@ Supaya diagram mudah dipahami berikan judul atau title pada chat yang akan di bu
 Setelah data berhasil dimasukkan maka harus di lakukan pengujian terlebih dahulu untuk memastikan data berhasil ditampilkan sekaligus menghindari kesalahan saat push pada repository. Setelah data berhasil di tampilkan data dapat di push ke repository yang telah tersedia. Dan pada peta akan berwarna hijau.
 
 **Hasil Visualisasi Data Jumlah Kunjungan Wisatawan Di Nusa Tenggara Barat**
-Data keseluruhan MapLinker dapat dilihat pada https://whoisarvian.github.io/maplinker.github.io/
+Data keseluruhan MapLinker dapat dilihat pada MapLinker
 
 ![PETA](https://user-images.githubusercontent.com/43957413/88156810-8635d380-cc3c-11ea-8aec-6dfdda7e7924.PNG)
 
