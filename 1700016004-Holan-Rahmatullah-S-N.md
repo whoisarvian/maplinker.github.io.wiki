@@ -8,7 +8,7 @@ Visualisasi data merupakan representasi visual dan teknik interaksi dengan meman
 
 Data yang akan di Visualisasikan pada proyek kali ini merupakan data yang memiliki cakupan tiap Provinsi, setiap data diharapkan  mampu memberikan informasi yang ada pada provinsi tersebut. Pada tugas ini, penulis membuat visualisasikan data proyeksi jumlah kelahiran dan kematian penduduk pada provinsi DKI Jakarta. Berikut data yang berhasil dikumpulkan oleh penulis :
 
-![UAS 1](https://user-images.githubusercontent.com/56098129/88074166-42da5700-cba1-11ea-9275-7bc4f711d8ad.PNG)
+![Table UAS](https://user-images.githubusercontent.com/56098129/88208469-74275580-cc7b-11ea-8ac1-ebcf62fb924e.PNG)
 
 ## Menyiapkan Data JSON
 
