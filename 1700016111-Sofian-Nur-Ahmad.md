@@ -9,6 +9,7 @@ Menyiapkan **data.json.** kode untuk setiap provinsi berbeda beda, untuk DIY mem
 ![Sofi](https://user-images.githubusercontent.com/55955184/88311272-de52ff80-cd3a-11ea-8bfb-184bdfb6fe93.PNG)
 
 kemudian membuat charts data yang akan ditampilkan. untuk tugas ini penulis menggunakan BarCharts untuk memvisualisasi kan datanya.
+
 ![sofi2](https://user-images.githubusercontent.com/55955184/88311624-528da300-cd3b-11ea-98b9-82ace1178599.PNG)
 
 kemudian hasil dari data yang telah di visualisasikan akan tampak seperti pada gambar dibawah:
