@@ -1,1 +1,3 @@
-asasas
+### Proses Visualisasi Data ###
+
+Data Visualisasi adalah teknik menyajikan data secara visual melalui grafik, chart, peta dengan tujuan informasi tetap informatif dengan tampilan yang menarik dan mudah dipahami. Visualisasi data dapat menggambarkan relasi dan pola antara variabel yang ada dalam data. Para pengambil keputusan akan melihat koneksi antara data yang bersifat multi-dimensi. Friedman (2008), tujuan pokok visualisasi data ialah untuk mengomunikasikan informasi secara jelas dan efektif melalui sarana grafis
