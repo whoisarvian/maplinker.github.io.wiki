@@ -6,7 +6,7 @@ Data Visualisasi adalah teknik menyajikan data secara visual melalui grafik, cha
 
 Pada kali ini Penulis ingin memvisualisasikan data sekolah dasar negeri di Yogyakarta , data ini memuat informasi tentang kelayakan sekolah dasar tersebut, data yang akan di tampilkan yaitu 4 tahun terakhir dari tahun ini , penulis mendapatkan sumber data dari situs [http://bappeda.jogjaprov.go.id/](http://bappeda.jogjaprov.go.id/dataku/data_dasar/index/478-jumlah-sekolah) , gambar di bawak ini adalah data yang berhasil penulis dapatkan :
 
-![image](https://user-images.githubusercontent.com/55968389/88291529-90ca9880-cd22-11ea-9f0f-76a7483f293f.png)
+![image](https://user-images.githubusercontent.com/55968389/88301709-2bc96f80-cd2f-11ea-970c-016e8efd944a.png)
 
 ### Menyiapkan Data Json ###
 
