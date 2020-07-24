@@ -1,0 +1,5 @@
+# Dokumentasi Proses Visualisasi Data Aplikasi MapLinker
+Visualisasi data merupakan representasi visual dan teknik interaksi dengan memanfaatkan indera penglihatan manusia yang diolah dalam pikiran sehingga memungkinkan pengguna dapat melihat, menjelajahi, dan memahami sejumlah besar informasi sekaligus. Visualisasi informasi membantu pengguna untuk memperoleh pengetahuan melalui berbagai macam variabel data yang disajikan dalam bentuk grafis.
+
+## Menyiapkan Data Row
+Data yang akan di Visualkan adalah sebuah data pada tiap Provinsi yang setiap datanya berbeda dan seorang Mahasiwa bertanggung jawab akan masing-masing data. Data yang saya akan Visualisasikan pada Aplikasi MapLinker ini adalah data jumlah Penduduk Berdasarkan Agama yang dianut di Provinsi Maluku Utara. Berikut adalah data yang berhasil dikumpulkan:
