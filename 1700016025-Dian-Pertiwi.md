@@ -5,7 +5,7 @@ MapLinker adalah alat analisis, serta antarmuka penelusuran, yang memfasilitasi 
 Pusat kesehatan masyarakat (Puskesmas) Kalimantan Timur sebagai ujung tombak dan sekaligus sebagai tolak ukur pelayanan publik di bidang kesehatan, merupakan salah satu pilar dalam memenuhi tuntutan reformasi birokrasi.Selaku pelayanan kesehatan yang langsung bersentuhan dengan masyarakat, tentu harus mendapat pengakuan dari pemerintah dalam memberikan pelayanan.
 #
 #
-# Meyiapkan Data row
+# Menyiapkan Data row
 Data yang akan divisualisasikan adalah data provinsi yang setiap data berbeda-beda sesuai data yang diinginkan. berikut adalah data Puskesmas Kalimantan Timur 2015 yang bersumber data dari Badan Pusat Statistik Provinsi Kaltim
 #
 #
