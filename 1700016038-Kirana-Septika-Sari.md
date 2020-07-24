@@ -6,9 +6,11 @@ Disini yang dilakukan adalah cloning project yang sudah disiapkan, di local proj
 
 ### 2. Menyiapkan Data Row
 Data Row merupakan sekumpulan baris data yang memuat beberapa variable informasi. Disini, penulis mendapatkan data dari sumber BPS Provinsi Sumsel (https://sumsel.bps.go.id/site/pilihdata.html). Kemudian pilih data yang dibutuhkan pada web BPS Sumsel lalu unduh data.
+![](https://user-images.githubusercontent.com/67455876/88363347-f44bd900-cda9-11ea-944c-5ca37afceab9.PNG)
 
 ### 3. Menyiapkan Data Dalam File JSON
 Untuk memvisualisasikan data dalam project ini penulis hanya mengubah atau menmasukan isi data pada assets/ID/data.json. Data yang telah diperoleh sebelumnya masih dalam bentuk excel yang kemudian kita ubah dalam bentuk data json.
+
 
 ### 4. Memvisualisasikan Data
 Cara memvisualisaikan yang sudah diperoleh yaitu : 
