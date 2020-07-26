@@ -1,4 +1,5 @@
-Visualisasi Data
+### Visualisasi Data
+
 Visualisasi data adalah teknik untuk menyajikan data secara visual melalui grafik, chart, peta dan sebagainya agar data memiliki tampilan menarik dan informatif. Project visualisasi yang dibuat pada kesempatan kali ini adalah Maplinker(peta). Disini penulis memvisualisasikan data Potensi Produksi Komoditas Sektor Pertanian Provinsi Sumatera Selatan tepatnya pada tahun 2019. Adapun langkah visualisasi sebagai berikut:
 
 1. Menyiapkan Framework Pengembangan
