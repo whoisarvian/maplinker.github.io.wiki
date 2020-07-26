@@ -7,4 +7,5 @@ Disini yang dilakukan adalah cloning project yang sudah disiapkan, di local proj
 
 2. Menyiapkan Data Row
 Data Row merupakan sekumpulan baris data yang memuat beberapa variable informasi. Disini, penulis mendapatkan data dari sumber BPS Provinsi Sumbar (https://sumbar.bps.go.id/statictable/2019/02/22/443/banyaknya-desa-kelurahan-menurut-keberadaan-pembakaran-lahan-dan-penggalian-c.html). Kemudian pilih data yang dibutuhkan pada web BPS Sumbar lalu unduh data. 
+https://github.com/whoisarvian/maplinker.github.io/issues/7#issue-665818714
 
