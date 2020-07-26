@@ -6,6 +6,14 @@ Visualisasi data adalah teknik untuk menyajikan data secara visual melalui grafi
 Disini yang dilakukan adalah cloning project yang sudah disiapkan, di local project kita.
 
 2. Menyiapkan Data Row
-Data Row merupakan sekumpulan baris data yang memuat beberapa variable informasi. Disini, penulis mendapatkan data dari sumber BPS Provinsi Sumbar (https://sumbar.bps.go.id/statictable/2019/02/22/443/banyaknya-desa-kelurahan-menurut-keberadaan-pembakaran-lahan-dan-penggalian-c.html). Kemudian pilih data yang dibutuhkan pada web BPS Sumbar lalu unduh data. 
-https://github.com/whoisarvian/maplinker.github.io/issues/7#issue-665818714
+Data Row merupakan sekumpulan baris data yang memuat beberapa variable informasi. Disini, Saya mendapatkan data dari sumber BPS Provinsi Sumbar (https://sumbar.bps.go.id/statictable/2019/02/22/443/banyaknya-desa-kelurahan-menurut-keberadaan-pembakaran-lahan-dan-penggalian-c.html). Kemudian pilih data yang dibutuhkan pada web BPS Sumbar lalu unduh data. 
 
+3. Menyiapkan Data Dalam File JSON
+Untuk memvisualisasikan data dalam project ini kita hanya mengubah atau memasukan isi data pada assets/ID/data.json. Data yang telah diperoleh sebelumnya masih dalam bentuk excel yang kemudian kita ubah dalam bentuk data json.
+
+4. Memvisualisasikan Data
+* Pastikan data provinsi yang akan dimasukkan kedalam project sesuai dengan "ID" atau "Kode" Provinsi
+* Beri judul untuk nama visualisasi kemudian pilih bentuk chart yang digunakan dan jangan lupa untuk memberi nama kolom yang akan divisualisasikan.
+* Isi data dengan kolom yang sesuai
+
+5. Setelah selesai diedit pada bagian asset/ID/data.json, simpan perubahan kemudian untuk melihat perubahan dapat dipanggil di localhost.
