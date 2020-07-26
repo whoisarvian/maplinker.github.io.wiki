@@ -14,6 +14,7 @@ Untuk memvisualisasikan data dalam project ini kita hanya mengubah atau memasuka
 4. Memvisualisasikan Data
 * Pastikan data provinsi yang akan dimasukkan kedalam project sesuai dengan "ID" atau "Kode" Provinsi
 * Beri judul untuk nama visualisasi kemudian pilih bentuk chart yang digunakan dan jangan lupa untuk memberi nama kolom yang akan divisualisasikan.
+![4 1](https://user-images.githubusercontent.com/43957563/88485547-bf55a700-cfa0-11ea-95a1-f84061d98759.PNG)
 * Isi data dengan kolom yang sesuai
 ![3](https://user-images.githubusercontent.com/43957563/88485418-b6180a80-cf9f-11ea-895e-08cc4b098a60.PNG)
 5. Setelah selesai diedit pada bagian asset/ID/data.json, simpan perubahan kemudian untuk melihat perubahan dapat dipanggil di localhost.
