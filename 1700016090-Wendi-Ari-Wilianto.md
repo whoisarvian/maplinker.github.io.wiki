@@ -20,3 +20,11 @@ Dari data diatas penulis akan memberikan 2 infomasi, yaitu jumlah sarana kesehat
 Untuk memvisualisasikan data yang disiapkan sebelumnya, penulis harus mengubah menjadi data JSON atau memasukkan pada file **assets/ID/data.json**. Berikut adalah data yang telah dimasukkan data pada **data.json**.
 
 
+![json](https://user-images.githubusercontent.com/64460650/88758502-c9d79280-d192-11ea-9010-3c71bc780f82.PNG)
+
+### 3. Tahap Memvisualisasikan Data
+Berikut adalah tahapan dalam memvisualisasikan data :
+
+a. pastikan bahwa data yang akan dimasukkan tepat berada pada Provinsi yang dipilih dengan memperhatikan ID dan Kode pada Provinsi.
+
+![code 1](https://user-images.githubusercontent.com/64460650/88758512-d0fea080-d192-11ea-84a9-b37acb47a469.PNG)
