@@ -10,7 +10,7 @@ b. Menghitung sebuah gambaran dalam hal perhitungan apapun yang terdapat dalam g
 c. Menyampaikan informasi yang ada dalam gambar tersebut. 
 
 ### Menyiapkan Data Row
-data yang akan di visualisasikan adalah data Jumlah produksi Tanaman Hias di Jawa Barat (Tangkai),data diambil dari https://jabar.bps.go.id. 
+data yang akan di visualisasikan adalah data Jumlah produksi Tanaman Hias di Jawa Barat (Tangkai), data diambil dari https://jabar.bps.go.id. 
 berikut adalah datanya : 
 
 ![](https://github.com/NeniOctavia/Visualisasi-Informasi/blob/master/data.PNG)
