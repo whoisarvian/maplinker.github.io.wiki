@@ -9,6 +9,10 @@ b. Menghitung sebuah gambaran dalam hal perhitungan apapun yang terdapat dalam g
 
 c. Menyampaikan informasi yang ada dalam gambar tersebut. 
 
+### Menyiapkan Data Row
+data yang akan di visualisasikan adalah data Jumlah produksi Tanaman Hias di Jawa Barat (Tangkai), berikut adalah datanya : 
+![](https://github.com/NeniOctavia/Visualisasi-Informasi/blob/master/data.PNG)
+
 ### Contoh Proyek Visualisasi Informasi
 dibawah ini adalah contoh visualisasi informasi peta : 
 ![](https://github.com/NeniOctavia/Visualisasi-Informasi/blob/master/satu.png)
