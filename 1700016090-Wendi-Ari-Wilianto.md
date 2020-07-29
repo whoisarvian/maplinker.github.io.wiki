@@ -25,6 +25,26 @@ Untuk memvisualisasikan data yang disiapkan sebelumnya, penulis harus mengubah m
 ### 3. Tahap Memvisualisasikan Data
 Berikut adalah tahapan dalam memvisualisasikan data :
 
-a. pastikan bahwa data yang akan dimasukkan tepat berada pada Provinsi yang dipilih dengan memperhatikan ID dan Kode pada Provinsi.
+a. Pastikan bahwa data yang akan dimasukkan tepat berada pada Provinsi yang dipilih dengan memperhatikan **ID **dan **Kode** pada Provinsi.
+
+![id prov](https://user-images.githubusercontent.com/64460650/88758862-b547ca00-d193-11ea-8264-98944f3080a7.PNG)
+
+b. Selanjutnya berikan judul pada data yang akan kita visuliasikan, dan pilih bentuk chart yang akan digunakan dan juga masukkan data.
 
 ![code 1](https://user-images.githubusercontent.com/64460650/88758512-d0fea080-d192-11ea-84a9-b37acb47a469.PNG)
+
+![code 2](https://user-images.githubusercontent.com/64460650/88758521-d4922780-d192-11ea-910e-8f33346c217b.PNG)
+
+### 4. Hasil Visualisasi Data
+Dibawah ini adalah hasil dari visualisasi yang telah dilakukan, dengan tahapan-tahapan diatas.
+
+
+
+![sarana 19](https://user-images.githubusercontent.com/64460650/88756841-d8bc4600-d18e-11ea-9376-7bb348156105.PNG)
+
+
+
+![sarana 2](https://user-images.githubusercontent.com/64460650/88756847-dc4fcd00-d18e-11ea-9ea2-62855f32ce27.PNG)
+
+
+![full map](https://user-images.githubusercontent.com/64460650/88756852-e1ad1780-d18e-11ea-926d-1b7808121923.PNG)
