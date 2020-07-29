@@ -37,11 +37,11 @@ setelah semua **"Data Jumlah Wisatawan Asean yang berkunjung ke Bali di Tahun 20
 
 ## **Melihat Hasil Visualisasi Data**
 
-Berikut hasil dari Visualisasi **"Data Jumlah Wisatawan Asean yang berkunjung ke Bali di Tahun 2020"**. Data keseluruhan MapLinker dapat dilihat pada [MapLinker](https://whoisarvian.github.io/maplinker.github.io/)
+Berikut hasil dari Visualisasi **"Data Jumlah Wisatawan Asean yang berkunjung ke Bali di Tahun 2020"**. Data keseluruhan dapat dilihat pada [MapLinker](https://whoisarvian.github.io/maplinker.github.io/)
 
 ![image](https://user-images.githubusercontent.com/62318730/88757860-39e51900-d191-11ea-90bc-14e66cc83392.png)
 
-Untuk melihat data yang sudah di edit tadi lakukan dengan langkah zoom in pada profinsi Bali dan Klik pada profinsi tersebut. Maka hasil data diagram akan muncul seperti berikut : 
+Untuk melihat data yang sudah di edit tadi lakukan dengan langkah zoom in pada **Provinsi Bali** dan Klik pada profinsi tersebut. Maka hasil data diagram akan muncul seperti berikut : 
 
 ![image](https://user-images.githubusercontent.com/62318730/88758236-28504100-d192-11ea-91b6-e370735c311a.png)
 
