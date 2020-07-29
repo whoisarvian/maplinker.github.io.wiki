@@ -5,7 +5,7 @@ Data yang akan di Visualkan adalah sebuah data pada tiap Provinsi yang setiap da
 
 Data Kelayakan Jalan dan Jumlah Kendaraan Bermotor (KBM) di Kota Bandung Tahun 2018:
 
-![daata](<a href="https://ibb.co/qrdKRWJ"><img src="https://i.ibb.co/qrdKRWJ/index.png" alt="index" border="0"></a>)
+![daata](https://i.ibb.co/qrdKRWJ/index.png)
 
 ## Berikut hasil dari Visualisasi Data Kelayakan Jalan dan Jumlah Kendaraan Bermotor (KBM) di Kota Bandung Tahun 2018. Data keseluruhan MapLinker dapat dilihat pada MapLinker.
 ![gambar](https://i.ibb.co/vYQ5v6M/gambar.png)
