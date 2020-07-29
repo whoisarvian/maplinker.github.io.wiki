@@ -5,7 +5,7 @@ Data yang akan di Visualkan adalah sebuah data pada tiap Provinsi yang setiap da
 
 Data Kelayakan Jalan dan Jumlah Kendaraan Bermotor (KBM) di Kota Bandung Tahun 2018:
 
-![data](http://localhost/UAS_visin/index.png)
+![data](file:///C:/xampp/htdocs/UAS_visin/index.png)
 
-## Berikut hasil dari Visualisasi Data Persentase Penduduk Bekerja Menurut Lapangan Pekerjaan Utama di Riau, Agustus 2017-Agustus 2019. Data keseluruhan MapLinker dapat dilihat pada MapLinker.
-![gambar](http://localhost/UAS_visin/gambar.png)
+## Berikut hasil dari Visualisasi Data Kelayakan Jalan dan Jumlah Kendaraan Bermotor (KBM) di Kota Bandung Tahun 2018. Data keseluruhan MapLinker dapat dilihat pada MapLinker.
+![gambar](file:///C:/xampp/htdocs/UAS_visin/gambar.png)
